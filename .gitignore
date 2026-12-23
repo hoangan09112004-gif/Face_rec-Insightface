@@ -16,4 +16,4 @@ env/
 
 # Cấu hình trình soạn thảo
 .vscode/
-.idea/
+.idea/.venv/
