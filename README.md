@@ -1,6 +1,6 @@
 # 🛡️ HỆ THỐNG NHẬN DIỆN KHUÔN MẶT - HƯỚNG DẪN CÀI ĐẶT
-
-# --- BƯỚC 1: CÀI ĐẶT THƯ VIỆN ---
+    # Hoàn thiện hệ thống nhận diện khuôn mặt bằng InsightFace
+    # --- BƯỚC 1: CÀI ĐẶT THƯ VIỆN ---
 # Mở Terminal và chạy lệnh sau:
 pip install -r requirements.txt
 

@@ -1,3 +1,4 @@
+    # Hoàn thiện hệ thống nhận diện khuôn mặt bằng InsightFace
 import cv2
 from src.engine import FaceEngine  
 from src.ui import FaceAppUI       

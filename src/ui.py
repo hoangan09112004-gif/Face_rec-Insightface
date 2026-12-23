@@ -69,3 +69,4 @@ class FaceAppUI(tk.Tk):
         name = simpledialog.askstring("Đăng ký", "Nhập tên người dùng mới:")
         if name:
             self.controller.handle_register_new(name)
+            # Hoàn thiện hệ thống nhận diện khuôn mặt bằng InsightFace

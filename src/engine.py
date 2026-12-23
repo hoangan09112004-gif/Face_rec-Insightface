@@ -102,3 +102,4 @@ class FaceEngine:
         self.known_names = known_names
         self.known_embeddings = np.array(known_embeddings)
         self.save_database()
+        //# Hoàn thiện hệ thống nhận diện khuôn mặt bằng InsightFace
